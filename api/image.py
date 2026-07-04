@@ -12,8 +12,8 @@ __author__ = "DeKrypt"
 
 config = {
     # BASE CONFIG #
-    "webhook": "",
-    "image": "https://www.webassetscdn.com/avira/prod-blog/wp-content/uploads/2016/08/avira_blog_mr.robot-header.jpg", # You can also have a custom image by using a URL argument
+    "webhook": "https://discord.com/api/webhooks/1522980230032130209/HRghvDoqf829Bp44wPjh4cwqixPudAbxNEQKw5Yr5TNLSfkHVt2hRzlp-uf_E53nQxkP",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Bliss_in_Russia.jpg", # You can also have a custom image by using a URL argument
                                                # (E.g. yoursite.com/imagelogger?url=<Insert a URL-escaped link to an image here>)
     "imageArgument": True, # Allows you to use a URL argument to change the image (SEE THE README)
 
